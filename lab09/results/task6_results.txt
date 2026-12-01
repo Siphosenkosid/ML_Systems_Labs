@@ -1,0 +1,53 @@
+
+LAB 09 - TASK 6: ENERGY AND CARBON
+--------------------------------------------------
+
+CONFIGURATION
+Device: CPU
+CPU threads: 4
+Country: Poland
+Tracking mode: Machine
+Random seed: 42
+
+TRAINING RESULTS
+Epochs: 1
+Training samples: 60000
+Training batch size: 64
+Training accuracy: 81.22%
+Training loss: 0.5231
+Duration: 37.158200 seconds
+Energy: 0.0001387970 kWh
+Emissions: 0.0000878901 kg CO2e
+Energy per sample: 2.313283025347e-09 kWh
+
+INFERENCE RESULTS
+Batch size: 1
+Warm-up: 10
+Repetitions: 100
+Duration: 0.062513 seconds
+Energy: 0.0000002344 kWh
+Emissions: 0.0000001484 kg CO2e
+Energy per sample: 2.343717131392e-09 kWh
+
+COMPARISON
+Training-to-inference total energy ratio: 592.21x
+
+LIMITATIONS
+- CodeCarbon estimates hardware energy consumption.
+- Carbon intensity is based on country-level data.
+- Actual electricity sources can vary over time.
+- Background processes may influence machine-level tracking.
+- Short inference runs may produce unreliable estimates.
+- Training and inference process different sample counts.
+- Training includes data loading and optimization.
+- Inference excludes data loading and preprocessing.
+- Energy per sample is also affected by batch size.
+- Embodied hardware emissions are not included.
+
+CONCLUSION
+Training requires forward propagation, backpropagation
+and parameter updates, while inference only requires
+forward propagation.
+
+The measurements are estimates and should not be
+treated as exact electricity meter readings.

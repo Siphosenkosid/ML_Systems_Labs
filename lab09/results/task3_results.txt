@@ -1,0 +1,25 @@
+LAB 09 - TASK 3: THROUGHPUT SCALING
+-----------------------------------------------------------------
+Batch 1: Latency = 0.5006 ms, Throughput = 1997.50 samples/sec, Speedup = 1.00x
+Batch 2: Latency = 1.0758 ms, Throughput = 1859.10 samples/sec, Speedup = 0.93x
+Batch 4: Latency = 1.3615 ms, Throughput = 2938.04 samples/sec, Speedup = 1.47x
+Batch 8: Latency = 1.5332 ms, Throughput = 5218.00 samples/sec, Speedup = 2.61x
+Batch 16: Latency = 2.7020 ms, Throughput = 5921.58 samples/sec, Speedup = 2.96x
+Batch 32: Latency = 5.3732 ms, Throughput = 5955.49 samples/sec, Speedup = 2.98x
+Batch 64: Latency = 8.7893 ms, Throughput = 7281.54 samples/sec, Speedup = 3.65x
+Batch 128: Latency = 15.5768 ms, Throughput = 8217.37 samples/sec, Speedup = 4.11x
+
+TASK 3 SUMMARY
+--------------------------------------------------
+Best batch size: 128
+Maximum throughput: 8217.37 samples/sec
+Maximum throughput speedup: 4.11x
+
+DIMINISHING RETURNS
+First improvement below 5% occurs at batch size 2.
+
+LIMITATIONS
+Measurements were collected on a CPU using 4 threads.
+The 5% threshold is a practical heuristic.
+Independent repeated benchmark runs are needed
+to confirm a stable throughput plateau.

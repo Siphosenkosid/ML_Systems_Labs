@@ -1,0 +1,32 @@
+LAB 09 - TASK 4: CPU THREAD SCALING
+---------------------------------------------------------------------------
+Threads: 1 | Latency: 0.3970 ms | Speedup: 1.00x | Ideal: 1x | Efficiency: 100.00%
+Threads: 2 | Latency: 0.3616 ms | Speedup: 1.10x | Ideal: 2x | Efficiency: 54.90%
+Threads: 4 | Latency: 0.4833 ms | Speedup: 0.82x | Ideal: 4x | Efficiency: 20.53%
+Threads: 8 | Latency: 0.5092 ms | Speedup: 0.78x | Ideal: 8x | Efficiency: 9.74%
+
+TASK 4 SUMMARY
+--------------------------------------------------
+
+Logical CPU cores: 8
+Best thread count: 2
+Minimum mean latency: 0.3616 ms
+Maximum measured speedup: 1.10x
+Parallel efficiency: 54.90%
+
+OBSERVATIONS
+Ideal linear speedup assumes that all operations
+can be perfectly parallelized without overhead.
+
+Actual speedup may be lower because of:
+- Thread management overhead
+- Sequential operations
+- Memory bandwidth limitations
+- CPU resource contention
+
+LIMITATIONS
+The experiment uses single-sample inference.
+Thread counts above the number of logical CPU
+cores may cause oversubscription.
+Results are based on one benchmark run per
+thread configuration.

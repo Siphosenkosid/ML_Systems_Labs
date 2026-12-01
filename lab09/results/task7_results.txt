@@ -1,0 +1,58 @@
+
+LAB 09 - TASK 7: PYTORCH VS ONNX RUNTIME
+--------------------------------------------------
+
+CONFIGURATION
+Device: CPU
+Threads: 4
+Batch size: 1
+Warm-up: 10
+Repetitions per round: 100
+Benchmark rounds: 5
+Random seed: 42
+
+OUTPUT VALIDATION
+Outputs match: True
+Maximum absolute difference: 0.0000000447
+
+PYTORCH RESULTS
+Mean latency: 0.5425 ms
+Run-to-run standard deviation: 0.0596 ms
+P50: 0.5163 ms
+P95: 0.7050 ms
+P99: 1.2714 ms
+Throughput: 1843.48 samples/sec
+
+ONNX RUNTIME RESULTS
+Mean latency: 0.0857 ms
+Run-to-run standard deviation: 0.0096 ms
+P50: 0.0878 ms
+P95: 0.1014 ms
+P99: 0.1875 ms
+Throughput: 11673.24 samples/sec
+
+PERFORMANCE COMPARISON
+ONNX speedup: 6.33x
+ONNX latency reduction: 84.21%
+
+PAIRED RUN-TO-RUN ANALYSIS
+Mean latency difference: 0.456785 ms
+Standard deviation of differences: 0.067437 ms
+Approximate 95% confidence interval:
+[0.373051, 0.540519] ms
+
+Mean difference exceeds the observed standard deviation of paired differences.
+
+CONCLUSION
+ONNX Runtime was faster in this experiment. The approximate 95% paired confidence interval excludes zero.
+
+LIMITATIONS
+- Only five paired benchmark rounds were performed.
+- All measurements were collected in one process.
+- Successive rounds may not be fully independent.
+- Confidence intervals assume approximately
+  independent and normally distributed differences.
+- CPU temperature and frequency may vary.
+- Model loading and ONNX export are excluded.
+- Input preprocessing is excluded.
+- Results apply to this model and hardware.

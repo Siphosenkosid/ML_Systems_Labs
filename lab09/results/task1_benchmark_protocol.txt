@@ -1,0 +1,60 @@
+
+LAB 09 - TASK 1: BENCHMARK PROTOCOL
+--------------------------------------------------
+
+1. OBJECTIVE
+Measure the inference performance of a CNN model
+using the Fashion-MNIST dataset.
+
+2. WORKLOAD
+Dataset: Fashion-MNIST
+Model: Convolutional Neural Network (CNN)
+Operation: Single-sample inference
+Batch size: 1
+Input shape: (1, 1, 28, 28)
+Data type: Float32
+
+3. SYSTEM CONFIGURATION
+Operating system: Windows
+Processor: Intel64 Family 6 Model 142 Stepping 10, GenuineIntel
+Python version: 3.11.8
+PyTorch version: 2.3.1+cpu
+Device: CPU
+CPU threads: 4
+
+4. BENCHMARK SETTINGS
+Random seed: 42
+Warm-up iterations: 10
+Measurement repetitions: 100
+
+5. PERFORMANCE METRICS
+- Median latency (p50)
+- 95th percentile latency (p95)
+- 99th percentile latency (p99)
+- Throughput (samples per second)
+
+6. CONTROLLED CONDITIONS
+- Close unnecessary background applications.
+- Keep the laptop connected to a power supply.
+- Use the same model and input data.
+- Keep CPU thread count consistent.
+- Use evaluation mode.
+- Disable gradient calculations during inference.
+
+7. MEASUREMENT PROCEDURE
+- Initialize the model and input.
+- Record the first inference separately.
+- Perform 10 warm-up iterations.
+- Measure 100 inference repetitions.
+- Calculate latency percentiles and throughput.
+- Save results and generate plots.
+
+8. LIMITATIONS
+Performance may be affected by CPU temperature,
+background processes, operating system scheduling
+and hardware limitations.
+
+9. REPRODUCIBILITY
+Use the same random seed, model configuration,
+software environment and measurement procedure
+for comparable experiments.

@@ -1,0 +1,37 @@
+
+LAB 09 - TASK 2: SINGLE-SAMPLE LATENCY
+--------------------------------------------------
+
+BENCHMARK CONFIGURATION
+Device: CPU
+CPU threads: 4
+Batch size: 1
+Random seed: 42
+Warm-up iterations: 10
+Repetitions: 100
+Input shape: (1, 1, 28, 28)
+
+LATENCY RESULTS
+Cold-start latency: 388.0724 ms
+Mean latency: 0.3901 ms
+Standard deviation: 0.0254 ms
+
+p50 latency: 0.3871 ms
+p95 latency: 0.4195 ms
+p99 latency: 0.4950 ms
+
+Minimum latency: 0.3543 ms
+Maximum latency: 0.5569 ms
+
+THROUGHPUT
+Throughput: 2563.68 samples/second
+
+COLD-START ANALYSIS
+Cold-start to median ratio: 1002.51x
+Observation: First inference was slower than median warmed-up inference.
+
+LIMITATIONS
+Only one cold-start measurement was collected.
+The model uses randomly initialized weights.
+The benchmark measures model inference only,
+excluding dataset loading and preprocessing.

@@ -1,0 +1,79 @@
+LAB 09 - TASK 5: ROOFLINE EXPERIMENT
+---------------------------------------------------------------------------
+CPU: Intel Core i7-8650U
+CPU threads: 4
+Warm-up: 10
+Repetitions: 100
+
+Workload: MatMul 128x128
+Time: 0.0597 ms
+Performance: 70.2258 GFLOP/s
+Arithmetic intensity: 21.3333
+Classification: Compute-bound
+
+Workload: MatMul 256x256
+Time: 0.3159 ms
+Performance: 106.2219 GFLOP/s
+Arithmetic intensity: 42.6667
+Classification: Compute-bound
+
+Workload: MatMul 512x512
+Time: 1.4792 ms
+Performance: 181.4771 GFLOP/s
+Arithmetic intensity: 85.3333
+Classification: Compute-bound
+
+Workload: MatMul 1024x1024
+Time: 12.5333 ms
+Performance: 171.3420 GFLOP/s
+Arithmetic intensity: 170.6667
+Classification: Compute-bound
+
+Workload: MatMul 2048x2048
+Time: 85.9114 ms
+Performance: 199.9719 GFLOP/s
+Arithmetic intensity: 341.3333
+Classification: Compute-bound
+
+Workload: Element-wise addition
+Time: 7.2196 ms
+Performance: 1.3851 GFLOP/s
+Arithmetic intensity: 0.0833
+Classification: Memory-bound
+
+TASK 5 SUMMARY
+--------------------------------------------------
+
+Best matrix size: 2048
+Maximum matrix performance: 199.97 GFLOP/s
+
+Estimated base-clock peak: 243.20 GFLOP/s
+Percentage of base-clock reference: 82.23%
+
+Measured memory bandwidth: 16.62 GB/s
+Published peak bandwidth: 37.50 GB/s
+Percentage of published bandwidth: 44.32%
+
+ROOFLINE ANALYSIS
+Ridge point: 6.49 FLOP/byte
+
+Matrix multiplication has relatively high arithmetic
+intensity because matrix elements can be reused.
+
+Element-wise addition has low arithmetic intensity
+because each element requires memory access but
+only one floating-point operation.
+
+LIMITATIONS
+- CPU compute peak is estimated at base frequency.
+- Actual CPU frequency can change during execution.
+- Memory bandwidth depends on RAM configuration.
+- Matrix memory traffic is a theoretical minimum.
+- Cache effects and execution overhead affect results.
+- Classifications are roofline predictions, not
+  direct measurements of hardware bottlenecks.
+- Percentages above 100 may occur when turbo
+  frequency or cache effects exceed the reference.
+
+SOURCE
+https://www.intel.com/content/www/us/en/products/sku/124968/intel-core-i78650u-processor-8m-cache-up-to-4-20-ghz/specifications.html
