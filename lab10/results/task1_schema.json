@@ -1,0 +1,42 @@
+{
+    "model": "baseline_cnn.onnx",
+    "dataset": "Fashion-MNIST",
+    "baseline_accuracy": 0.9094,
+    "regression_threshold": 0.8894,
+    "input": {
+        "shape": [
+            28,
+            28
+        ],
+        "tensor_shape": [
+            1,
+            1,
+            28,
+            28
+        ],
+        "dtype": "float32",
+        "range": [
+            0,
+            1
+        ],
+        "channels": 1
+    },
+    "output": {
+        "shape": [
+            10
+        ],
+        "type": "class probabilities",
+        "classes": [
+            "T-shirt/top",
+            "Trouser",
+            "Pullover",
+            "Dress",
+            "Coat",
+            "Sandal",
+            "Shirt",
+            "Sneaker",
+            "Bag",
+            "Ankle boot"
+        ]
+    }
+}

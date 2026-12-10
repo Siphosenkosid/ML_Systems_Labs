@@ -1,0 +1,43 @@
+LAB 10 - TASK 4: LOAD TESTING
+------------------------------------------------------------
+Tool: Locust 2.28.0
+Configured duration: 60 seconds per test
+Endpoint: POST /predict
+Concurrent users: 1, 10, 50, 100
+
+PERFORMANCE RESULTS
+------------------------------------------------------------
+Users: 1 | Requests: 189 | Failures: 0 | P50: 13.00 ms | P95: 25.00 ms | P99: 34.00 ms | RPS: 3.29
+Users: 10 | Requests: 1756 | Failures: 0 | P50: 11.00 ms | P95: 96.00 ms | P99: 170.00 ms | RPS: 30.43
+Users: 50 | Requests: 7943 | Failures: 0 | P50: 19.00 ms | P95: 230.00 ms | P99: 410.00 ms | RPS: 139.79
+Users: 100 | Requests: 12717 | Failures: 0 | P50: 80.00 ms | P95: 440.00 ms | P99: 760.00 ms | RPS: 219.33
+
+SUMMARY
+------------------------------------------------------------
+Total requests: 22605
+Total failures: 0
+Throughput scaling: 66.61x
+
+LAB 9 OFFLINE BENCHMARK
+P50: 0.3871 ms
+P95: 0.4195 ms
+P99: 0.495 ms
+Average: 0.3901 ms
+
+ANALYSIS
+Throughput increased with concurrent users.
+Tail latency increased under heavier loads.
+The API handled all recorded requests successfully.
+REST API latency includes HTTP, JSON processing,
+input validation and model inference.
+
+LIMITATIONS
+Lab 9 and Lab 10 use different model artifacts.
+Synthetic images were used for load testing.
+The server and load generator shared one computer.
+Each load level was evaluated in one retained run.
+The experiment does not establish maximum capacity.
+
+CONCLUSION
+The API supported 100 concurrent simulated users
+without recorded request failures.

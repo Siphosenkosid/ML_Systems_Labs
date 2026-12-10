@@ -1,0 +1,67 @@
+{
+    "health": {
+        "status_code": 200,
+        "response": {
+            "status": "healthy",
+            "model_loaded": true,
+            "model": "baseline_cnn.onnx",
+            "runtime": "ONNX Runtime",
+            "device": "CPU"
+        },
+        "passed": true
+    },
+    "valid_image": {
+        "status_code": 200,
+        "expected_status": 200,
+        "response": {
+            "prediction": 8,
+            "class_name": "Bag",
+            "confidence": 0.9781580567359924,
+            "probabilities": [
+                0.005149818491190672,
+                0.00047523199464194477,
+                0.0025987019762396812,
+                0.001617895788513124,
+                0.00024329996085725725,
+                0.0010286984033882618,
+                0.007335824891924858,
+                0.0007823797059245408,
+                0.9781580567359924,
+                0.0026101393159478903
+            ]
+        },
+        "passed": true
+    },
+    "invalid_shape": {
+        "status_code": 400,
+        "expected_status": 400,
+        "response": {
+            "detail": "Image must have a shape of 28 x 28."
+        },
+        "passed": true
+    },
+    "invalid_range": {
+        "status_code": 400,
+        "expected_status": 400,
+        "response": {
+            "detail": "Pixel values must be between 0 and 1."
+        },
+        "passed": true
+    },
+    "negative_values": {
+        "status_code": 400,
+        "expected_status": 400,
+        "response": {
+            "detail": "Pixel values must be between 0 and 1."
+        },
+        "passed": true
+    },
+    "invalid_type": {
+        "status_code": 400,
+        "expected_status": 400,
+        "response": {
+            "detail": "Invalid input. Provide a 28 x 28 numeric image."
+        },
+        "passed": true
+    }
+}
