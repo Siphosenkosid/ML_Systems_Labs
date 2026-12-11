@@ -1,0 +1,65 @@
+
+CREDIT CARD FRAUD DETECTION
+DEPLOYMENT MONITORING REPORT
+============================================================
+
+REQUEST STATISTICS
+------------------------------------------------------------
+Total requests: 19
+Successful requests: 13
+Rejected requests: 6
+Logged server errors: 0
+Success rate: 68.42%
+Rejection rate: 31.58%
+
+PREDICTION STATISTICS
+------------------------------------------------------------
+Legitimate predictions: 9
+Suspected fraud predictions: 4
+Fraud prediction rate: 30.77%
+
+LATENCY STATISTICS
+------------------------------------------------------------
+Mean latency: 6.5798 ms
+Minimum latency: 4.3124 ms
+Maximum latency: 8.5333 ms
+P50 latency: 6.6606 ms
+P95 latency: 8.4499 ms
+P99 latency: 8.5166 ms
+
+MONITORING VALIDATION
+------------------------------------------------------------
+Input hashes present: True
+Rejected requests have no prediction: True
+Valid fraud probabilities: True
+Valid latency measurements: True
+Monitoring passed: True
+
+LIMITATIONS
+------------------------------------------------------------
+The logs contain held-out demonstration transactions
+and synthetic API tests.
+
+The rejection rate reflects deliberate validation tests,
+not a production service failure rate.
+
+The fraud prediction rate is not representative of
+real-world fraud prevalence.
+
+Latency measures server-side prediction processing,
+excluding network and logging overhead.
+
+The small sample limits the reliability of tail
+latency estimates such as P95 and P99.
+
+Monitoring uses local JSONL storage without automated
+log rotation or unhandled exception tracking.
+
+CONCLUSION
+------------------------------------------------------------
+The deployed fraud detection API records prediction
+requests, transaction hashes, classification results,
+probability scores and processing latency.
+
+Invalid requests are rejected and recorded separately.
+Raw transaction features are not stored in monitoring logs.

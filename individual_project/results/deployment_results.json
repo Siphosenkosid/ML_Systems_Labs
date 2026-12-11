@@ -1,0 +1,121 @@
+{
+    "total_transactions": 10,
+    "legitimate_samples": 5,
+    "fraudulent_samples": 5,
+    "model_agreements": 10,
+    "correct_predictions": 9,
+    "sample_accuracy": 0.9,
+    "average_latency_ms": 6.823659999999999,
+    "transactions": [
+        {
+            "transaction_number": 1,
+            "actual_class": 0,
+            "offline_prediction": 0,
+            "api_prediction": 0,
+            "classification": "Legitimate",
+            "fraud_probability": 0.029823893700146195,
+            "latency_ms": 5.3882,
+            "model_agreement": true,
+            "correct_prediction": true
+        },
+        {
+            "transaction_number": 2,
+            "actual_class": 0,
+            "offline_prediction": 0,
+            "api_prediction": 0,
+            "classification": "Legitimate",
+            "fraud_probability": 0.020219504755812114,
+            "latency_ms": 7.9624,
+            "model_agreement": true,
+            "correct_prediction": true
+        },
+        {
+            "transaction_number": 3,
+            "actual_class": 0,
+            "offline_prediction": 0,
+            "api_prediction": 0,
+            "classification": "Legitimate",
+            "fraud_probability": 0.01346448407280688,
+            "latency_ms": 8.3943,
+            "model_agreement": true,
+            "correct_prediction": true
+        },
+        {
+            "transaction_number": 4,
+            "actual_class": 0,
+            "offline_prediction": 0,
+            "api_prediction": 0,
+            "classification": "Legitimate",
+            "fraud_probability": 0.0012203947343389402,
+            "latency_ms": 8.2433,
+            "model_agreement": true,
+            "correct_prediction": true
+        },
+        {
+            "transaction_number": 5,
+            "actual_class": 0,
+            "offline_prediction": 0,
+            "api_prediction": 0,
+            "classification": "Legitimate",
+            "fraud_probability": 0.008744524791366516,
+            "latency_ms": 4.3124,
+            "model_agreement": true,
+            "correct_prediction": true
+        },
+        {
+            "transaction_number": 6,
+            "actual_class": 1,
+            "offline_prediction": 0,
+            "api_prediction": 0,
+            "classification": "Legitimate",
+            "fraud_probability": 0.22241802763730265,
+            "latency_ms": 5.3064,
+            "model_agreement": true,
+            "correct_prediction": false
+        },
+        {
+            "transaction_number": 7,
+            "actual_class": 1,
+            "offline_prediction": 1,
+            "api_prediction": 1,
+            "classification": "Suspected Fraud",
+            "fraud_probability": 0.9999999999999998,
+            "latency_ms": 6.6606,
+            "model_agreement": true,
+            "correct_prediction": true
+        },
+        {
+            "transaction_number": 8,
+            "actual_class": 1,
+            "offline_prediction": 1,
+            "api_prediction": 1,
+            "classification": "Suspected Fraud",
+            "fraud_probability": 0.9999999999997913,
+            "latency_ms": 7.0489,
+            "model_agreement": true,
+            "correct_prediction": true
+        },
+        {
+            "transaction_number": 9,
+            "actual_class": 1,
+            "offline_prediction": 1,
+            "api_prediction": 1,
+            "classification": "Suspected Fraud",
+            "fraud_probability": 0.785972293116033,
+            "latency_ms": 8.5333,
+            "model_agreement": true,
+            "correct_prediction": true
+        },
+        {
+            "transaction_number": 10,
+            "actual_class": 1,
+            "offline_prediction": 1,
+            "api_prediction": 1,
+            "classification": "Suspected Fraud",
+            "fraud_probability": 0.9999999999378366,
+            "latency_ms": 6.3868,
+            "model_agreement": true,
+            "correct_prediction": true
+        }
+    ]
+}
