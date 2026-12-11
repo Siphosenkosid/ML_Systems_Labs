@@ -6,7 +6,8 @@
             "model_loaded": true,
             "model": "baseline_cnn.onnx",
             "runtime": "ONNX Runtime",
-            "device": "CPU"
+            "device": "CPU",
+            "monitoring": "enabled"
         },
         "passed": true
     },

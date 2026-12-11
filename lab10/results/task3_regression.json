@@ -8,7 +8,7 @@
     "regression_threshold": 0.8894,
     "measured_accuracy": 0.909,
     "accuracy_drop_percentage_points": 0.039999999999995595,
-    "evaluation_time_seconds": 0.9992647003382444,
+    "evaluation_time_seconds": 1.0682854996994138,
     "passed": true,
     "test_indices": [
         7006,

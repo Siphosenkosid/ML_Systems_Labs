@@ -1,0 +1,66 @@
+{
+    "normal_operation": {
+        "simulated": true,
+        "daily_drift": {
+            "2026-12-08": false,
+            "2026-12-09": false,
+            "2026-12-10": false
+        },
+        "baseline_accuracy": 0.9094,
+        "current_accuracy": 0.909,
+        "accuracy_drop_percentage_points": 0.04,
+        "consecutive_drift_days": 0,
+        "retraining_required": false,
+        "reasons": [],
+        "decision": "CONTINUE MONITORING"
+    },
+    "single_day_drift": {
+        "simulated": true,
+        "daily_drift": {
+            "2026-12-08": false,
+            "2026-12-09": false,
+            "2026-12-10": true
+        },
+        "baseline_accuracy": 0.9094,
+        "current_accuracy": 0.9,
+        "accuracy_drop_percentage_points": 0.94,
+        "consecutive_drift_days": 1,
+        "retraining_required": false,
+        "reasons": [],
+        "decision": "CONTINUE MONITORING"
+    },
+    "persistent_drift": {
+        "simulated": true,
+        "daily_drift": {
+            "2026-12-08": true,
+            "2026-12-09": true,
+            "2026-12-10": true
+        },
+        "baseline_accuracy": 0.9094,
+        "current_accuracy": 0.9,
+        "accuracy_drop_percentage_points": 0.94,
+        "consecutive_drift_days": 3,
+        "retraining_required": true,
+        "reasons": [
+            "Data drift detected for three consecutive days."
+        ],
+        "decision": "RETRAINING REQUIRED"
+    },
+    "accuracy_degradation": {
+        "simulated": true,
+        "daily_drift": {
+            "2026-12-08": false,
+            "2026-12-09": false,
+            "2026-12-10": false
+        },
+        "baseline_accuracy": 0.9094,
+        "current_accuracy": 0.83,
+        "accuracy_drop_percentage_points": 7.94,
+        "consecutive_drift_days": 0,
+        "retraining_required": true,
+        "reasons": [
+            "Model accuracy dropped by more than 5 percentage points."
+        ],
+        "decision": "RETRAINING REQUIRED"
+    }
+}

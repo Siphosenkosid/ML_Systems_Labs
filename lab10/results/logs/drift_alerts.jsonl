@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-10T21:55:15.097794+00:00", "scenario": "Shifted data", "reference_samples": 5000, "current_samples": 200, "reference_mean": 0.28940239548683167, "current_mean": 0.6294870376586914, "ks_statistic": 0.912, "p_value": 7.690404100359654e-196, "threshold": 0.01, "drift_detected": true, "status": "DRIFT ALERT"}
